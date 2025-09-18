@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Pebble - Accessories Store</title>
+    <link rel="stylesheet" href="CSS/Home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header  -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav-brand">
+                    <a href="#home" class="logo">Pink Pebble</a>
+                </div>
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="ProductDtls.html">Products</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="Contact Us.html">Contact Us</a></li>
+                        <li><a href="Login.HTML">Login</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="logo">Shine With Style</h1>
+            <h2>Welcome Discover Your Elegance</h2>
+            <p>
+            <h4>Our distinctive accessories,<br>carefully designed for you!</h4>
+            </p>
+            <button class="btn" onclick="location.href='#products'">BUY NOW</button>
+        </div>
+    </section>
+    <!-- services Section -->
+    <section class="services" id="about">
+        <div class="container">
+            <div class="services-content">
+                <!-- Image Section -->
+                <div class="image-section">
+                    <img src="images/image16.jpg" alt="Accessories Image">
+                </div>
+                <!-- Text Section -->
+                <div class="text-section">
+                    <h2>We Provide The Best Quality Accessories</h2>
+                    <p>
+                        Elevate your style with our exquisite collection of women's accessories.
+                        From timeless jewelry to elegant handbags, each piece is meticulously crafted to enhance your
+                        unique charm and complement your personal style. Discover the perfect accessory to complete your
+                        look and express your individuality.
+                    </p>
+
+                    <button onclick="location.href='#products'">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>OUR PRODUCTS</h2>
+            <p>
+                Elevate Your Style with Timeless Elegance<br>
+                Meticulously crafted to enhance your personal style,<br>
+                Each piece is designed to complement your unique charm.
+            </p>
+            <div class="product-grid">
+                <div class="products-items">
+                    <div class="product-item">
+                        <div class="img">
+                            <img src="images/series.jpg" alt="Gold Series">
+                        </div>
+                        <h3>Silver Chain</h3>
+                        <p>Discover our exquisite collection of accessories</p>
+                        <div class="buttons">
+                            <button onclick="addToCart('Gold Series', 200)">BUY NOW</button>
+                            <span>Price: 200 pounds</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="img"><img src="images/Gold Ring pink.jpg" alt="Gold Ring"></div>
+                        <h3>Gold Ring</h3>
+                        <p>Discover our exquisite collection of accessories</p>
+                        <div class="buttons">
+                            <button onclick="addToCart('Gold Ring', 1000)">BUY NOW</button>
+                            <span>Price: 1000 pounds</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="img">
+                            <img src="images/Silver Bracelet pink.jpg" alt="Silver Bracelet">
+
+                        </div>
+                        <h3>Silver Bracelet</h3>
+                        <p>Discover our exquisite collection of accessories</p>
+                        <div class="buttons">
+                            <button onclick="addToCart('Silver Bracelet', 80)">BUY NOW</button>
+                            <span>Price: 80 pounds</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="img">
+                            <img src="images/Silver erring pink.jpg" alt="Silver Erring">
+                        </div>
+                        <h3>Silver Ring</h3>
+                        <p>Discover our exquisite collection of accessories</p>
+                        <div class="buttons">
+                            <button onclick="addToCart('Silver Ring', 180)">BUY NOW</button>
+                            <span>Price: 180 pounds</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button onclick="loadMoreProducts()" class="inline-button">SEE MORE</button>
+        </div>
+    </section>
+    <!-- Our Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <h2>Our Team</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis, natus?</p>
+            <div class="team-members">
+                <div class="team-member">
+                    <div class="img">
+                        <img src="images/Bassant2.jpg" alt="Team Member 1">
+                    </div>
+                    <div class="member-info">
+                        <h3>Bassant Elboray</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="img">
+                        <img src="images/yasmeen.jpg" alt="Team Member 1">
+                    </div>
+                    <div class="member-info">
+                        <h3>yasmeen Hamada</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="img">
+                        <img src="images/Rawan2.jpg" alt="Team Member 1">
+                    </div>
+                    <div class="member-info">
+                        <h3>Rawan Saeed</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="img">
+                        <img src="images/salsabile.jpg" alt="Team Member 1">
+                    </div>
+                    <div class="member-info">
+                        <h3>Salsabile Mohamed</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="img">
+                        <img src="images/Basmala2.jpg" alt="Team Member 1">
+                    </div>
+                    <div class="member-info">
+                        <h3>Basmala Khaled</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="img">
+                        <img src="images/nada.jpg" alt="Team Member 1">
+                    </div>
+                    <div class="member-info">
+                        <h3>Nada Hegazy</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+   
+     <!-- Footer Section -->
+     <footer class="footer">
+        <div class="container">
+            <h2>Pink Pebble</h2>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> fayoum, Egypt</p>
+                <p><i class="fas fa-envelope"></i> Pink Pebble@website.com</p>
+                <p><i class="fas fa-phone"></i> +201116799571</p>
+            </div>
+            <ul>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="Contact Us.html">Contact Us</a></li>
+                <!-- <li><a href="contact-us/index.html">Contact Us</a></li>  -->
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <div class="contact-us">
+                <button><i class="fas fa-envelope"></i> Contact Us</button>
+            </div>
+            <p>&copy; 2025 Pink Pebble. All rights reserved.</p>
+           
+        </div>
+    </footer>
+    <script src="JS/Home.js"></script>
+</body>
+</html>
